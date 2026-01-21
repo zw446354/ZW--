@@ -1,0 +1,7 @@
+{
+  "name": "ZW-工具库",
+  "description": "A high-performance image processing suite powered by Gemini AI for one-click background removal and e-commerce product staging.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
